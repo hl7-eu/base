@@ -34,7 +34,7 @@
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSObservation.html" target="_blank">
+          <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSObservation.html" target="_blank">
             EHDSObservation
           </a>
         </li>

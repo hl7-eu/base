@@ -35,7 +35,7 @@ The models are expected to continue evolving, with updates incorporated into thi
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSHumanName.html" target="_blank">
+          <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSHumanName.html" target="_blank">
         EHDSHumanName
           </a>
         </li>
@@ -72,50 +72,38 @@ The models are expected to continue evolving, with updates incorporated into thi
         <tbody>
           <tr>
             <td>use</td>
-            
             <td>equivalent</td>
             <td>HumanName</td><td>use</td>
-            
-            <td>e.g. official, usual, nickname.</td>
+            <td>The EHDS model uses CodeableConcept (HL7 Name Use); use is a code. e.g. official, usual, nickname.</td>
           </tr>
           <tr>
             <td>text</td>
-            
             <td>equivalent</td>
             <td>HumanName</td><td>text</td>
-            
             <td>Typically a single string.</td>
           </tr>
           <tr>
             <td>family</td>
-            
-            <td>equivalent</td>
+            <td>source-is-broader-than-target</td>
             <td>HumanName</td><td>family</td>
-            
-            <td></td>
+            <td>The EHDS model allows several family names (0..*); family is a single string (0..1), so multiple family names are combined in it.</td>
           </tr>
           <tr>
             <td>given</td>
-            
             <td>equivalent</td>
             <td>HumanName</td><td>given</td>
-            
             <td>Array in FHIR.</td>
           </tr>
           <tr>
             <td>prefix</td>
-            
             <td>equivalent</td>
             <td>HumanName</td><td>prefix</td>
-            
             <td>e.g. Dr, Prof, Sir.</td>
           </tr>
           <tr>
             <td>suffix</td>
-            
             <td>equivalent</td>
             <td>HumanName</td><td>suffix</td>
-            
             <td>e.g. Jr, MD, PhD.</td>
           </tr>
         </tbody>

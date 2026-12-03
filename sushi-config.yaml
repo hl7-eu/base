@@ -82,8 +82,12 @@ pages:
     title: Introduction
   modelmap.html:
     title: Model Map
+  modelmap-xtehr.html:
+    title: Model Map (Xt-EHR)
   logicalmodels.md:
     title: Logical Models
+  logicalmodels-xtehr.md:
+    title: Logical Models (Xt-EHR)
   missing-data.md:
     title: Handling Missing Data
   changes.md:
@@ -127,6 +131,44 @@ pages:
      title: EHDSMedication to FHIR Medication Mapping
   map-ehdsmedicationstatement.html:
      title: EHDSMedicationUse to FHIR MedicationStatement Mapping
+
+  # Model Mapping (Xt-EHR)
+  map-ehdsaddress-xtehr.html:
+     title: EHDSAddress to FHIR Address Mapping (Xt-EHR)
+  map-ehdsbodystructure-xtehr.html:
+     title: EHDSBodyStructure to FHIR BodyStructure Mapping (Xt-EHR)
+  map-ehdshealthprofessional-xtehr.html:
+     title: EHDSHealthProfessional to FHIR PractitionerRole, Practitioner Mapping (Xt-EHR)
+  map-ehdsorganisation-xtehr.html:
+     title: EHDSOrganisation to FHIR Organization Mapping (Xt-EHR)
+  map-ehdslocation-xtehr.html:
+     title: EHDSLocation to FHIR Location Mapping (Xt-EHR)
+  map-ehdshumanname-xtehr.html:
+     title: EHDSHumanName to FHIR HumanName Mapping (Xt-EHR)
+  map-ehdspatient-xtehr.html:
+     title: EHDSPatient to FHIR Patient Mapping (Xt-EHR)
+  map-ehdstelecom-xtehr.html:
+     title: EHDSTelecom to FHIR ContactPoint Mapping (Xt-EHR)
+  map-ehdsalert-xtehr.html:
+     title: EHDSAlert to FHIR Flag Mapping (Xt-EHR)
+  map-ehdsallergyintolerance-xtehr.html:
+     title: EHDSAllergyIntolerance to FHIR AllergyIntolerance Mapping (Xt-EHR)
+  map-ehdscondition-xtehr.html:
+     title: EHDSCondition to FHIR Condition Mapping (Xt-EHR)
+  map-ehdsobservation-xtehr.html:
+     title: EHDSObservation to FHIR Observation Mapping (Xt-EHR)
+  map-ehdsprocedure-xtehr.html:
+     title: EHDSProcedure to FHIR Procedure Mapping (Xt-EHR)
+  map-ehdsimmunisation-xtehr.html:
+     title: EHDSImmunisation to FHIR Immunization Mapping (Xt-EHR)
+  map-ehdsdocument-xtehr.html:
+     title: EHDSDocument to FHIR Composition Mapping (Xt-EHR)
+  map-ehdsdocument-report-xtehr.html:
+     title: EHDSDocument to FHIR DiagnosticReport Mapping (Xt-EHR)
+  map-ehdsmedication-xtehr.html:
+     title: EHDSMedication to FHIR Medication Mapping (Xt-EHR)
+  map-ehdsmedicationstatement-xtehr.html:
+     title: EHDSMedicationUse to FHIR MedicationStatement Mapping (Xt-EHR)
   #  map-ehdsmedicationprescription.html:
   #   title: EHDSMedicationprescription to FHIR MedicationRequest Mapping
 
@@ -208,9 +250,11 @@ menu:
   Functional:
 #    Use cases: usecases.html
     Logical Models: logicalmodels.html
+    Logical Models (Xt-EHR): logicalmodels-xtehr.html
 #   Workflow 
   Implementation:
     Mapping to Profiles: modelmap.html
+    Mapping to Profiles (Xt-EHR): modelmap-xtehr.html
 #    Examples: examples.html
 #    Implementation Notes: implementationnotes.html  
   About:
