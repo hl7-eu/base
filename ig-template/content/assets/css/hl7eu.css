@@ -86,6 +86,11 @@ p.lead {
   max-width: 70ch;
 }
 
+/* mapping notes: element required in the logical model but optional in the target profile */
+td.card-gap {
+  background: #fff59d;
+}
+
 /* warning box */
 blockquote.dragon {
   background: #fff1f0;
@@ -264,6 +269,21 @@ caption {
       border-top: 1px solid #d0d7de;
       padding: 8px;
       vertical-align: top;
+    }
+
+    /* model map rows whose mapping still refers to the Xt-EHR models */
+    .model-map-block .model-index tbody tr.mapping-to-update td,
+    .model-map-block .mapping-to-update-sample {
+      background: #fff8e1;
+    }
+
+    .model-map-block .model-index tbody tr.mapping-to-update td:first-child {
+      box-shadow: inset 4px 0 0 #f0ad4e;
+    }
+
+    .model-map-block .mapping-to-update-sample {
+      padding: 0 4px;
+      border-left: 4px solid #f0ad4e;
     }
 
     .model-map-block .model-index code {

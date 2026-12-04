@@ -8,21 +8,27 @@
 
     <!-- <td>✅ Ready for review</td> -->
 
-    <div class="model-map-block">
-        <div class="callout-wrapper">
-            <div class="callout-box">
-                <strong>Ongoing alignment:</strong>The models are expected to continue evolving,
-                with updates incorporated into this Implementation Guide to maintain alignment with
-                the EHDS Implementing Acts.</div>
-        </div>
-    </div>
-
     <h3>EHDS Logical Models → FHIR Profiles</h3>
     <a> </a>
 
+    <blockquote class="stu-note">
+        <p><strong>⚠️ Under public comment:</strong> the EHDS logical information models
+            mapped on this page are currently in public comment. The final version will be
+            published by March 2027, together with the EHDS Implementing Acts. The models, and
+            the profiles of this guide that realise them, may change until then.</p>
+    </blockquote>
+
+    <blockquote class="stu-note">
+        <p><strong>⚠️ Mappings to be updated:</strong> the
+            <span class="mapping-to-update-sample">highlighted</span> rows in the tables below
+            are model maps still referring to the Xt-EHR models: their mapping details have not
+            yet been updated to the EHDS logical models (EEHRxF).</p>
+    </blockquote>
+
     <p>
-        The Xt-EHR Joint Action defines EHDS logical data models for core clinical and
-        administrative concepts. This Implementation Guide provides HL7 FHIR profiles
+        The <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/index.html">EHDS Logical Information Models</a>
+        Implementation Guide (EEHRxF) defines the EHDS logical data models for core clinical
+        and administrative concepts. This Implementation Guide provides HL7 FHIR profiles
         that realise those models.
     </p>
 
@@ -54,7 +60,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSAddress.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSAddress.html"
                             target="_blank">EHDSAddress</a>
                     </td>
                     <td>
@@ -70,7 +76,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSHumanName.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSHumanName.html"
                             target="_blank">EHDSHumanName</a>
                     </td>
                     <td>
@@ -86,7 +92,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSTelecom.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSTelecom.html"
                             target="_blank">EHDSTelecom</a>
                     </td>
                     <td>
@@ -121,7 +127,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSPatient.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSPatient.html"
                             target="_blank">EHDSPatient</a>
                     </td>
                     <td>
@@ -137,7 +143,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSHealthProfessional.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSHealthProfessional.html"
                             target="_blank">EHDSHealthProfessional</a>
                     </td>
                     <td>
@@ -157,7 +163,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSOrganisation.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSOrganisation.html"
                             target="_blank">EHDSOrganisation</a>
                     </td>
                     <td>
@@ -173,7 +179,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSLocation.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSLocation.html"
                             target="_blank">EHDSLocation</a>
                     </td>
                     <td>
@@ -189,7 +195,7 @@
                 <tr>
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSBodyStructure.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSBodyStructure.html"
                             target="_blank">EHDSBodyStructure</a>
                     </td>
                     <td>
@@ -221,10 +227,10 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSAlert.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSAlert.html"
                             target="_blank">EHDSAlert</a>
                     </td>
                     <td>
@@ -237,10 +243,10 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSAllergyIntolerance.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSAllergyIntolerance.html"
                             target="_blank">EHDSAllergyIntolerance</a>
                     </td>
                     <td>
@@ -255,10 +261,10 @@
 
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSCondition.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSCondition.html"
                             target="_blank">EHDSCondition</a>
                     </td>
                     <td>
@@ -271,10 +277,10 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSObservation.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSObservation.html"
                             target="_blank">EHDSObservation</a>
                         <span style="font-size:1.18em; line-height:1; vertical-align:0.08em;">
                             &#8224;</span>
@@ -289,10 +295,10 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSProcedure.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSProcedure.html"
                             target="_blank">EHDSProcedure</a>
                     </td>
                     <td>
@@ -305,10 +311,10 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSImmunisation.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSImmunisation.html"
                             target="_blank">EHDSImmunisation</a>
                     </td>
                     <td>
@@ -340,10 +346,10 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSDocument.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSDocument.html"
                             target="_blank">EHDSDocument</a>
                         <span style="font-size:1.18em; line-height:1; vertical-align:0.08em;">
                             &#8224;</span>
@@ -359,10 +365,10 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSDocument.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSDocument.html"
                             target="_blank">EHDSDocument</a>
                         <span style="font-size:1.18em; line-height:1; vertical-align:0.08em;">
                             &#8224;</span>
@@ -396,10 +402,10 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSMedication.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSMedication.html"
                             target="_blank">EHDSMedication</a>
                     </td>
                     <td>
@@ -412,10 +418,10 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
-                            href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSMedicationUse.html"
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSMedicationUse.html"
                             target="_blank">EHDSMedicationUse</a>
                     </td>
                     <td>
@@ -459,5 +465,181 @@
                 </ul>
             </div>
         </div>
+    </div>
+
+    <h4>
+        <span class="group-emoji">🗂️</span> Other EHDS Logical Models (not yet mapped) </h4>
+    <a> </a>
+
+    <p>
+        The EHDS logical models below are defined in the EHDS Logical Information Models
+        Implementation Guide (EEHRxF) but are not yet mapped to FHIR profiles in this guide.
+    </p>
+
+    <div class="table-wrapper">
+        <table class="model-index">
+            <thead>
+                <tr>
+                    <th>EHDS Logical Model</th>
+                    <th>Description</th>
+                    <th>Mapping Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSAdministeredDosage.html"
+                            target="_blank">EHDSAdministeredDosage</a>
+                    </td>
+                    <td>Administered dosage model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSAdvanceDirective.html"
+                            target="_blank">EHDSAdvanceDirective</a>
+                    </td>
+                    <td>Advance directive model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSAttachment.html"
+                            target="_blank">EHDSAttachment</a>
+                    </td>
+                    <td>Attachment model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSCarePlan.html"
+                            target="_blank">EHDSCarePlan</a>
+                    </td>
+                    <td>Care plan model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSDevice.html"
+                            target="_blank">EHDSDevice</a>
+                    </td>
+                    <td>Device or implant model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSDeviceUse.html"
+                            target="_blank">EHDSDeviceUse</a>
+                    </td>
+                    <td>Device use model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSDocumentSearchMetadata.html"
+                            target="_blank">EHDSDocumentSearchMetadata</a>
+                    </td>
+                    <td>Document search metadata model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSDosage.html"
+                            target="_blank">EHDSDosage</a>
+                    </td>
+                    <td>Dosage model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSEncounter.html"
+                            target="_blank">EHDSEncounter</a>
+                    </td>
+                    <td>Encounter model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSEndpoint.html"
+                            target="_blank">EHDSEndpoint</a>
+                    </td>
+                    <td>Endpoint model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSImagingStudy.html"
+                            target="_blank">EHDSImagingStudy</a>
+                    </td>
+                    <td>Imaging study model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSLaboratoryObservation.html"
+                            target="_blank">EHDSLaboratoryObservation</a>
+                    </td>
+                    <td>Model for observation performed by laboratory</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSMedicationAdministration.html"
+                            target="_blank">EHDSMedicationAdministration</a>
+                    </td>
+                    <td>Medication administration model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSRelatedPerson.html"
+                            target="_blank">EHDSRelatedPerson</a>
+                    </td>
+                    <td>Related person model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSSearchMetadata.html"
+                            target="_blank">EHDSSearchMetadata</a>
+                    </td>
+                    <td>Data group search metadata model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSServiceRequest.html"
+                            target="_blank">EHDSServiceRequest</a>
+                    </td>
+                    <td>Service request model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a
+                            href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSSpecimen.html"
+                            target="_blank">EHDSSpecimen</a>
+                    </td>
+                    <td>Specimen model</td>
+                    <td>Not yet mapped</td>
+                </tr>
+            </tbody>
+        </table>
     </div>
 </div>

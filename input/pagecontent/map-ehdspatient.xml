@@ -34,7 +34,7 @@ The models are expected to continue evolving, with updates incorporated into thi
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSPatient.html" target="_blank">
+          <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSPatient.html" target="_blank">
         EHDSPatient
           </a>
         </li>
@@ -74,59 +74,75 @@ The models are expected to continue evolving, with updates incorporated into thi
         <tbody>
           <tr>
             <td>identifier</td>
-            
             <td>equivalent</td>
             <td>Patient</td><td>identifier</td>
-            
-            <td></td>
+            <td class="card-gap">The EHDS model requires at least one identifier (1..*); PatientEuCore allows 0..*.</td>
+          </tr>
+          <tr>
+            <td>identifier.type</td>
+            <td>equivalent</td>
+            <td>Patient</td><td>identifier.type</td>
+            <td class="card-gap">HL7 Identifier Type, extended in the EHDS model with NI, HI, HIN, SS, REGPID and REGION. Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
+          </tr>
+          <tr>
+            <td>identifier.value</td>
+            <td>equivalent</td>
+            <td>Patient</td><td>identifier.value</td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
+          </tr>
+          <tr>
+            <td>identifier.system</td>
+            <td>equivalent</td>
+            <td>Patient</td><td>identifier.system</td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
           </tr>
           <tr>
             <td>name</td>
-            
             <td>equivalent</td>
             <td>Patient</td><td>name</td>
-            
-            <td></td>
+            <td>See the <a href="map-ehdshumanname.html">EHDSHumanName mapping</a>.</td>
           </tr>
           <tr>
             <td>dateOfBirth</td>
-
-            <td>equivalent</td>
+            <td>source-is-broader-than-target</td>
             <td>Patient</td><td>birthDate</td>
-
-            <td></td>
+            <td>The EHDS model uses dateTime; birthDate is a date. A time of birth, when needed, is carried in the birthTime extension (birthDate.extension:birthTime).</td>
           </tr>
           <tr>
             <td>deceased[x]</td>
-
             <td>equivalent</td>
             <td>Patient</td><td>deceased[x]</td>
-
-            <td></td>
+            <td>boolean or dateTime in both.</td>
           </tr>
           <tr>
             <td>administrativeGender</td>
-            
             <td>equivalent</td>
             <td>Patient</td><td>gender</td>
-            
-            <td></td>
+            <td class="card-gap">The EHDS model uses CodeableConcept (HL7 Administrative Gender); gender is a code. Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
+          </tr>
+          <tr>
+            <td>genderIdentity</td>
+            <td>equivalent</td>
+            <td>Patient</td><td>extension:gender-identity</td>
+            <td>Extension <code>individual-genderIdentity</code>.</td>
+          </tr>
+          <tr>
+            <td>sexForClinicalUse</td>
+            <td>equivalent</td>
+            <td>Patient</td><td>extension:sex-for-clinical-use</td>
+            <td>Extension <code>patient-sexParameterForClinicalUse</code>, value from HL7 Sex Parameter For Clinical Use.</td>
           </tr>
           <tr>
             <td>address</td>
-            
             <td>equivalent</td>
             <td>Patient</td><td>address</td>
-            
-            <td></td>
+            <td>See the <a href="map-ehdsaddress.html">EHDSAddress mapping</a>.</td>
           </tr>
           <tr>
             <td>telecom</td>
-            
             <td>equivalent</td>
             <td>Patient</td><td>telecom</td>
-            
-            <td></td>
+            <td>See the <a href="map-ehdstelecom.html">EHDSTelecom mapping</a>.</td>
           </tr>
         </tbody>
       </table>

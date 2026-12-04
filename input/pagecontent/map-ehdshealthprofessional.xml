@@ -34,7 +34,7 @@ The models are expected to continue evolving, with updates incorporated into thi
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSHealthProfessional.html" target="_blank">
+          <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSHealthProfessional.html" target="_blank">
         EHDSHealthProfessional
           </a>
         </li>
@@ -111,7 +111,7 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>source-is-broader-than-target</td>
             <td>Practitioner</td>
             <td>address</td>
-            <td>If they are not role specifc addresses. Practitioner is referenced in PractitionerRole.practitioner.</td>
+            <td>If they are not role-specific addresses. Practitioner is referenced in PractitionerRole.practitioner.</td>
           </tr>
 
           <tr>

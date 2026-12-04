@@ -36,7 +36,7 @@ The models are expected to continue evolving, with updates incorporated into thi
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSProcedure.html" target="_blank">
+          <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSProcedure.html" target="_blank">
         EHDSProcedure
           </a>
         </li>

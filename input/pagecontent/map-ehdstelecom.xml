@@ -33,7 +33,7 @@ The models are expected to continue evolving, with updates incorporated into thi
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSTelecom.html" target="_blank">
+          <a href="https://build.fhir.org/ig/EEHRxF/logical-model/en/StructureDefinition-EHDSTelecom.html" target="_blank">
         EHDSTelecom
           </a>
         </li>
@@ -73,27 +73,21 @@ The models are expected to continue evolving, with updates incorporated into thi
         <tbody>
           <tr>
             <td>use</td>
-            
             <td>equivalent</td>
             <td>ContactPoint</td><td>use</td>
-            
-            <td></td>
+            <td>The EHDS model uses CodeableConcept (HL7 Contact point use); use is a code.</td>
           </tr>
           <tr>
-            <td>type</td>
-            
+            <td>system</td>
             <td>equivalent</td>
             <td>ContactPoint</td><td>system</td>
-            
-            <td></td>
+            <td>The EHDS model uses CodeableConcept (HL7 Contact point system); system is a code.</td>
           </tr>
           <tr>
             <td>value</td>
-            
             <td>equivalent</td>
             <td>ContactPoint</td><td>value</td>
-            
-            <td></td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in ContactPoint.</td>
           </tr>
         </tbody>
       </table>
