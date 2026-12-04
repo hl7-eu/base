@@ -56,13 +56,6 @@ Description: """This profile introduces essential constraints and extensions for
 * ingredient
   * itemReference only Reference (MedicationEuCore)
   * itemCodeableConcept from $medicine-active-substances-uv-ips (example)
-    * ^binding.extension[0].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-    * ^binding.extension[=].extension[0].url = "purpose"
-    * ^binding.extension[=].extension[=].valueCode = #preferred
-    * ^binding.extension[=].extension[+].url = "valueSet"
-    * ^binding.extension[=].extension[=].valueCanonical = $eHDSISubstance
-    * ^binding.extension[=].extension[+].url = "documentation"
-    * ^binding.extension[=].extension[=].valueMarkdown = "MyHealth@EU crossborder value set for substances. Based on EMA SPOR SMS."
 
   * strength ^short = "Amount of substance in product (presentation or concentration strength)"
   * strength ^definition = """Definitional resources should be used for specifying the different types of strengths: presentation; concentration."""
