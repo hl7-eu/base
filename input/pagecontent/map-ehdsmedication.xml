@@ -216,7 +216,7 @@
             <td>Medication</td>
             <td>ingredient.isActive</td>
 
-            <td>Replicate per-item ingredients into<code>ingredient</code>. See note above about <i>
+            <td>Replicate per-item ingredients into <code>ingredient</code>. See note above about <i>
               item</i></td>
           </tr>
           <tr>
@@ -227,7 +227,7 @@
             <td>ingredient.itemCodeableConcept <span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>
               ingredient.item.concept <span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
 
-            <td>Replicate per-item ingredients into<code>ingredient</code>. See note above about <i>
+            <td>Replicate per-item ingredients into <code>ingredient</code>. See note above about <i>
               item</i></td>
           </tr>
 
@@ -241,15 +241,10 @@
             <td>Backbone element see below for mapping details.</td>
           </tr>
           <tr>
-            <td>item.ingredient.strengthInfo.strength</td>
-
-            <td>equivalent</td>
-            <td>Medication</td>
-            <td>ingredient.strength <span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>
-              ingredient.strengthRatio  <span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-
-            <td>Replicate per-item ingredients into<code>ingredient</code>. See note above about <i>
-              item</i></td>
+            <td>item.ingredient.strengthInfo.strength[x]</td>
+            <td>source-is-broader-than-target</td>
+            <td>Medication</td><td>ingredient.strength<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>ingredient.strength[x]<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
+            <td>The EHDS model allows a Ratio or a string; strength is a Ratio in R4 and a Ratio, CodeableConcept or Quantity in R5. Replicate per-item ingredients into ingredient. See note above about item</td>
           </tr>
 
           <tr>
@@ -262,7 +257,7 @@
               ingredient.strength[x].extension:basisOfStrengthSubstance <span
                 style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
 
-            <td>Replicate per-item ingredients into<code>ingredient</code>. See note above about <i>
+            <td>Replicate per-item ingredients into <code>ingredient</code>. See note above about <i>
               item</i>
             </td>
           </tr>
@@ -329,13 +324,10 @@
             <td></td>
           </tr>
           <tr>
-            <td>device.device[x]</td>
-
-            <td>source-is-broader-than-target</td>
-            <td>Medication</td>
-            <td>extension:device.extension:device.valueCodeableConcept</td>
-
-            <td>Only type of device (CodeableConcept) is expected. Reference not supported.</td>
+            <td>device.device</td>
+            <td>equivalent</td>
+            <td>Medication</td><td>extension:device.extension:device.valueCodeableConcept</td>
+            <td>Coded device type (CodeableConcept), as in the EHDS model.</td>
           </tr>
           <tr>
             <td>characteristic</td>

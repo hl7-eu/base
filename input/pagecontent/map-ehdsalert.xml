@@ -121,14 +121,6 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
           </tr>
           <tr>
-            <td>header.source</td>
-            
-            <td>no-map</td>
-            <td>Flag</td><td></td>
-            
-            <td>No direct native Flag element; consider extension if needed.</td>
-          </tr>
-          <tr>
             <td>header.language</td>
             
             <td>equivalent</td>
@@ -164,11 +156,9 @@ The models are expected to continue evolving, with updates incorporated into thi
           
           <tr>
             <td>code</td>
-            
             <td>equivalent</td>
             <td>Flag</td><td>code</td>
-            
-            <td></td>
+            <td>Optional (0..1) in the EHDS model; required (1..1) in FlagPatientEuCore.</td>
           </tr>
           <tr>
             <td>period</td>

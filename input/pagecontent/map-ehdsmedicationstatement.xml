@@ -113,15 +113,6 @@
             
             <td></td>
           </tr>
-          <tr>
-            <td>header.source</td>
-            
-            <td>equivalent</td>
-            <td>MedicationStatement</td>
-            <td>informationSource</td>
-            
-            <td></td>
-          </tr>
 
           <tr>
             <td>header.language</td>
@@ -133,16 +124,6 @@
             <td></td>
           </tr>
 
-          <!-- MEDICATION STATEMENT ELEMENTS -->
-          <tr>
-            <td>treatmentStatus</td>
-            
-            <td>equivalent</td>
-            <td>MedicationStatement</td>
-            <td>extension:adherence.code<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>adherence.code<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-            
-            <td></td>
-          </tr>
           
           <tr>
             <td>medication</td>
@@ -154,34 +135,19 @@
             <td>In the model only the Reference to <code>Medication</code>. </td>
           </tr>
 
-          <tr>
-            <td>changeType</td>
-
-            <td>no-map</td>
-            <td>MedicationStatement</td>
-            <td></td>
-
-            <td>No native element in MedicationStatement to record the change type ('added', 'removed', 'altered') within a medication summary; consider an extension if needed.</td>
-          </tr>
 
           <tr>
             <td>reason[x]</td>
-            
             <td>equivalent</td>
-            <td>MedicationStatement</td>
-            <td>reasonCode <span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>reason.concept<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-            
-            <td></td>
+            <td>MedicationStatement</td><td>reasonCode <span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>reason.concept<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
+            <td>The EHDS model allows a CodeableConcept or a string; a string reason can be carried in the CodeableConcept text.</td>
           </tr>
           
           <tr>
             <td>dosageInstructions</td>
-            
             <td>equivalent</td>
-            <td>MedicationStatement</td>
-            <td>dosage</td>
-            
-            <td>Map each EHDSDosaging row to a <code>dosage</code> element.</td>
+            <td>MedicationStatement</td><td>dosage</td>
+            <td class="card-gap">See the EHDSDosage model. Required (1..1) in the EHDS model; optional (0..*) in MedicationStatementEuCore.</td>
           </tr>
           <tr>
             <td>periodOfUse</td>

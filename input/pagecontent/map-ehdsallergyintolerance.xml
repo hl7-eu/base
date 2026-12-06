@@ -115,21 +115,11 @@ The models are expected to continue evolving, with updates incorporated into thi
             
             <td> </td>
           </tr>
-<tr>
+          <tr>
             <td>header.status</td>
-            
             <td>equivalent</td>
             <td>AllergyIntolerance</td><td>clinicalStatus</td>
-            
-            <td></td>
-          </tr>
-          <tr>
-            <td>header.source</td>
-            
-            <td>equivalent</td>
-            <td>AllergyIntolerance</td><td>asserter<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>participant.actor<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-            
-            <td>With participant.function = "http://terminology.hl7.org/CodeSystem/provenance-participant-type#informant"</td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in AllergyIntoleranceEuCore.</td>
           </tr>
            
 
@@ -144,6 +134,12 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>AllergyIntolerance</td><td>language</td>
             
             <td></td>
+          </tr>
+          <tr>
+            <td>type</td>
+            <td>equivalent</td>
+            <td>AllergyIntolerance</td><td>type</td>
+            <td>The EHDS model uses CodeableConcept (HL7 AllergyIntoleranceType); type is a code in R4 and a CodeableConcept in R5.</td>
           </tr>
 
           <!-- agentOrAllergen -->
@@ -165,14 +161,11 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
           </tr>
 
-          <!-- criticality -->
           <tr>
             <td>criticality</td>
-            
             <td>equivalent</td>
             <td>AllergyIntolerance</td><td>criticality</td>
-            
-            <td></td>
+            <td>The EHDS model uses CodeableConcept; criticality is a code.</td>
           </tr>
 
           <!-- certainty -->
@@ -216,31 +209,23 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
 
           <tr>
-            <td>reaction.agentOrAllergen</td>
-            
+            <td>reaction.substance</td>
             <td>equivalent</td>
             <td>AllergyIntolerance</td><td>reaction.substance</td>
-            
             <td>Maps the reaction-level causative agent where provided.</td>
           </tr>
 
-          <!-- reaction.manifestation -->
           <tr>
             <td>reaction.manifestation</td>
-            
             <td>equivalent</td>
             <td>AllergyIntolerance</td><td>reaction.manifestation</td>
-            
-            <td></td>
+            <td>Optional (0..*) in the EHDS model; required (1..*) in AllergyIntoleranceEuCore.</td>
           </tr>
-<!-- reaction.severity -->
           <tr>
             <td>reaction.severity</td>
-            
             <td>equivalent</td>
             <td>AllergyIntolerance</td><td>reaction.severity</td>
-            
-            <td></td>
+            <td>The EHDS model uses CodeableConcept; severity is a code.</td>
           </tr>
 
           <!-- reaction.onset (EHDS subelement) -->

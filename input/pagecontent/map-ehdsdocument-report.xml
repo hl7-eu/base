@@ -91,12 +91,9 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.identifier</td>
-            
             <td>equivalent</td>
-            <td>DiagnosticReport</td>
-            <td>identifier</td>
-            
-            <td>Multiple identifiers allowed; DiagnosticReport R4 allows 0..1, R5 0..*. <code>setId</code> in HL7 CDA</td>
+            <td>DiagnosticReport</td><td>identifier</td>
+            <td class="card-gap">Required (1..*) in the EHDS model; optional (0..*) in DiagnosticReportEuCore. setId in HL7 CDA.</td>
           </tr>
           <tr>
             <td>header.identifier</td>
@@ -109,21 +106,15 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.author[x]</td>
-            
             <td>related-to</td>
-            <td>DiagnosticReport</td>
-            <td>performer</td>
-            
-            <td>The author of the report is captured in the Composition.author element; but usually the performer is also the author of the report, even if they are distict participants</td>
+            <td>DiagnosticReport</td><td>performer</td>
+            <td class="card-gap">The author of the report is captured in the Composition.author element; but usually the performer is also the author of the report, even if they are distinct participants. Required (1..*) in the EHDS model; optional (0..*) in DiagnosticReportEuCore.</td>
           </tr>
           <tr>
             <td>header.date</td>
-            
             <td>equivalent</td>
-            <td>DiagnosticReport</td>
-            <td>issued</td>
-            
-            <td></td>
+            <td>DiagnosticReport</td><td>issued</td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in DiagnosticReportEuCore.</td>
           </tr>
           <tr>
             <td>header.status</td>
@@ -144,6 +135,12 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
           </tr>
           <tr>
+            <td>header.documentCategory</td>
+            <td>equivalent</td>
+            <td>DiagnosticReport</td><td>category</td>
+            <td class="card-gap">Broad category of the document (LOINC). Required (1..1) in the EHDS model; optional (0..*) in DiagnosticReportEuCore.</td>
+          </tr>
+          <tr>
             <td>header.documentType</td>
             
             <td>equivalent</td>
@@ -154,12 +151,9 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.documentTitle</td>
-            
             <td>no-map</td>
-            <td>DiagnosticReport</td>
-            <td></td>
-            
-            <td></td>
+            <td>DiagnosticReport</td><td></td>
+            <td class="card-gap">Required (1..1) in the EHDS model; no DiagnosticReport element. The title is carried in Composition.title.</td>
           </tr>
           <tr>
             <td>header.period</td>
@@ -172,12 +166,9 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.version</td>
-            
             <td>no-map</td>
-            <td>DiagnosticReport</td>
-            <td></td>
-            
-            <td></td>
+            <td>DiagnosticReport</td><td></td>
+            <td class="card-gap">Required (1..1) in the EHDS model; no DiagnosticReport element. The version is carried in the Composition (version extension in R4, version in R5).</td>
           </tr>
           <tr>
             <td>header.attestation</td>
@@ -186,7 +177,7 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>DiagnosticReport</td>
             <td></td>
             
-            <td>No native element in DiagnosticReport. Details about attestation are documented in the Compostion resource.</td>
+            <td>No native element in DiagnosticReport. Details about attestation are documented in the Composition resource.</td>
           </tr>
           <tr>
             <td>header.attestation.attester[x]</td>
@@ -195,14 +186,13 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>DiagnosticReport</td>
             <td></td>
             
-            <td>No native element in DiagnosticReport. Details about attester are documented in the Compostion resource.</td>
+            <td>No native element in DiagnosticReport. Details about attester are documented in the Composition resource.</td>
           </tr>
           <tr>
-            <td>header.attestation.datetime</td>
-            
+            <td>header.attestation.dateTime</td>
             <td>no-map</td>
             <td>DiagnosticReport</td><td></td>
-            <td>No native element in DiagnosticReport. Details about attestation date time are documented in the Compostion resource.</td>
+            <td>No native element in DiagnosticReport. Details about attestation date time are documented in the Composition resource.</td>
           </tr>
           <tr>
             <td>header.legalAuthentication</td>
@@ -211,7 +201,7 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>DiagnosticReport</td>
             <td></td>
             
-            <td>No native element in DiagnosticReport. Details about legal authentication are documented in the Compostion resource.</td>
+            <td>No native element in DiagnosticReport. Details about legal authentication are documented in the Composition resource.</td>
           </tr>
           <tr>
             <td>header.legalAuthentication.legalAuthenticator[x]</td>
@@ -220,22 +210,18 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>DiagnosticReport</td>
             <td></td>
             
-            <td>No native element in DiagnosticReport. Details about legal authenticator are documented in the Compostion resource.</td>
+            <td>No native element in DiagnosticReport. Details about legal authenticator are documented in the Composition resource.</td>
           </tr>
           <tr>
-            <td>header.legalAuthentication.datetime</td>
-            
+            <td>header.legalAuthentication.dateTime</td>
             <td>no-map</td>
             <td>DiagnosticReport</td><td></td>
-            <td>No native element in DiagnosticReport. Details about legal authentication date time are documented in the Compostion resource.</td>
+            <td>No native element in DiagnosticReport. Details about legal authentication date time are documented in the Composition resource.</td>
           </tr>
           <tr>
-            <td>header.eventType</td>
-            
+            <td>header.eventCategory</td>
             <td>related-to</td>
-            <td>DiagnosticReport</td>
-            <td>category</td>
-            
+            <td>DiagnosticReport</td><td>category</td>
             <td>The mapping proposed reflects a possible interpretation of this element as classification of the report; DocumentReference.category should be used if used for filtering document searches. If instead it represents the type of event that occurred, Composition.event.code for <span style="color:#2e7d32;font-weight:600;">〔R4〕</span> and Composition.event.detail.concept for<span style="color:#2e7d32;font-weight:600;">〔R5〕</span>is more appropriate.</td>
           </tr>
           <tr>
@@ -255,6 +241,12 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
             
             <td></td>
+          </tr>
+          <tr>
+            <td>header.countryOfOrigin</td>
+            <td>no-map</td>
+            <td>DiagnosticReport</td><td></td>
+            <td>No native DiagnosticReport element.</td>
           </tr>
 <!-- DOCUMENT BODY -->
           <tr>
