@@ -126,15 +126,6 @@
             <td></td>
           </tr>
           <tr>
-            <td>header.source</td>
-
-            <td>no-map</td>
-            <td>Observation</td>
-            <td>-</td>
-
-            <td>No direct native Observation element; consider extension if needed.</td>
-               </tr>
-          <tr>
             <td>header.language</td>
             
             <td>equivalent</td>
@@ -220,21 +211,15 @@
           </tr>
           <tr>
             <td>bodySite</td>
-            
             <td>source-is-broader-than-target</td>
-            <td>Observation</td>
-            <td>bodySite</td>
-            
-            <td></td>
+            <td>Observation</td><td>bodySite</td>
+            <td>Coded body site only. The full EHDSBodyStructure is carried in extension:bodyStructure (R4) or bodyStructure (R5) (next row).</td>
           </tr>
           <tr>
             <td>bodySite</td>
-            
-            <td>source-is-broader-than-target<br></br>equivalent</td>
-            <td>Observation</td>
-            <td>extension[bodyStructure]<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>bodyStructure<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-            
-            <td></td>
+            <td>equivalent</td>
+            <td>Observation</td><td>extension:bodyStructure<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>bodyStructure<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
+            <td>See the <a href="map-ehdsbodystructure.html">EHDSBodyStructure mapping</a>.</td>
           </tr>
           
 
@@ -297,12 +282,9 @@
           </tr>
           <tr>
             <td>referenceRange</td>
-            
             <td>equivalent</td>
-            <td>Observation</td>
-            <td>referenceRange</td>
-            
-            <td></td>
+            <td>Observation</td><td>referenceRange</td>
+            <td>referenceRange.normalValue exists in R5 only.</td>
           </tr>
           <tr>
             <td>interpretation</td>

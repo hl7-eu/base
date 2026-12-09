@@ -123,14 +123,6 @@ The models are expected to continue evolving, with updates incorporated into thi
 
             <td></td>
           </tr>
-          <tr>
-            <td>header.source</td>
-
-            <td>equivalent</td>
-            <td>Procedure</td><td>asserter<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>reportedReference<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-
-            <td></td>
-          </tr>
 
          
 
@@ -153,14 +145,11 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
           </tr>
 
-          <!-- procedureDate[x] -->
           <tr>
             <td>procedureDate[x]</td>
-            
             <td>equivalent</td>
             <td>Procedure</td><td>performed[x]<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>occurrence[x]<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-            
-            <td></td>
+            <td>Optional (0..1) in the EHDS model; required (1..1) in ProcedureEuCore.</td>
           </tr>
           
           <!-- procedureDate[x] -->
@@ -178,14 +167,17 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
           </tr>
 
-          <!-- bodySite -->
           <tr>
             <td>bodySite</td>
-            
-            <td>equivalent</td>
+            <td>source-is-broader-than-target</td>
             <td>Procedure</td><td>bodySite</td>
-            
-            <td></td>
+            <td>Coded body site only. The full EHDSBodyStructure is carried in the bodySite extension (next row).</td>
+          </tr>
+          <tr>
+            <td>bodySite</td>
+            <td>equivalent</td>
+            <td>Procedure</td><td>bodySite.extension:bodySite</td>
+            <td>Extension <code>bodySite</code>, referring to a BodyStructure. See the <a href="map-ehdsbodystructure.html">EHDSBodyStructure mapping</a>.</td>
           </tr>
 
           <!-- reason[x] -->

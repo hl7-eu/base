@@ -91,12 +91,9 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.identifier</td>
-            
             <td>equivalent</td>
-            <td>Composition</td>
-            <td>identifier</td>
-            
-            <td>Multiple identifiers allowed; Composition R4 allows 0..1, R5 0..*. <code>setId</code> in HL7 CDA</td>
+            <td>Composition</td><td>identifier</td>
+            <td>Required (1..*) in the EHDS model. CompositionEuCore requires one identifier in R4 (1..1) and allows several in R5 (1..*). setId in HL7 CDA.</td>
           </tr>
           <tr>
             <td>header.identifier</td>
@@ -142,6 +139,12 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td></td>
           </tr>
           <tr>
+            <td>header.documentCategory</td>
+            <td>equivalent</td>
+            <td>Composition</td><td>category</td>
+            <td class="card-gap">Broad category of the document (LOINC). Required (1..1) in the EHDS model; optional (0..*) in CompositionEuCore.</td>
+          </tr>
+          <tr>
             <td>header.documentType</td>
             
             <td>equivalent</td>
@@ -170,75 +173,51 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.version</td>
-            
             <td>related-to</td>
-            <td>Composition</td>
-            <td>extension:version<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>version<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
-            
-            <td></td>
+            <td>Composition</td><td>extension:version<span style="color:#2e7d32;font-weight:600;">〔R4〕</span><br></br>version<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in CompositionEuCore.</td>
           </tr>
           
           <tr>
             <td>header.attestation</td>
-            
-            <td>related-to</td>
-            <td>Composition</td>
-            <td>attester</td>
-            
-            <td>Use mode to distinguish assertions.</td>
+            <td>equivalent</td>
+            <td>Composition</td><td>attester:validator</td>
+            <td>The validator slice has attester.mode = professional.</td>
           </tr>
           <tr>
             <td>header.attestation.attester[x]</td>
-            
+            <td>source-is-broader-than-target</td>
+            <td>Composition</td><td>attester:validator.party</td>
+            <td>The EHDS model also allows a device; the validator slice allows only PractitionerEuCore or PractitionerRoleEuCore.</td>
+          </tr>
+          <tr>
+            <td>header.attestation.dateTime</td>
             <td>equivalent</td>
-            <td>Composition</td>
-            <td>attester.party</td>
-            
+            <td>Composition</td><td>attester:validator.time</td>
             <td></td>
           </tr>
           <tr>
-            <td>header.attestation.datetime</td>
-            
-            <td>equivalent</td>
-            <td>Composition</td>
-            <td>attester.time</td>
-            
-            <td>Set attester.mode as appropriate (e.g., professional).</td>
-          </tr>
-          <tr>
             <td>header.legalAuthentication</td>
-            
-            <td>related-to</td>
-            <td>Composition</td>
-            <td>attester</td>
-            
-            <td>Use attester.mode = "legal" for the legal authenticator.</td>
+            <td>equivalent</td>
+            <td>Composition</td><td>attester:legalAuthenticator</td>
+            <td>The legalAuthenticator slice has attester.mode = legal.</td>
           </tr>
           <tr>
             <td>header.legalAuthentication.legalAuthenticator[x]</td>
-            
-            <td>related-to</td>
-            <td>Composition</td>
-            <td>attester.party</td>
-            
-            <td>Use attester.mode = "legal" for the legal authenticator.</td>
-          </tr>
-          <tr>
-            <td>header.legalAuthentication.datetime</td>
-            
             <td>equivalent</td>
-            <td>Composition</td>
-            <td>attester.time</td>
-            
-            <td>Use attester.mode = "legal" for the legal authenticator.</td>
+            <td>Composition</td><td>attester:legalAuthenticator.party</td>
+            <td></td>
           </tr>
           <tr>
-            <td>header.eventType</td>
-            
+            <td>header.legalAuthentication.dateTime</td>
+            <td>equivalent</td>
+            <td>Composition</td><td>attester:legalAuthenticator.time</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>header.eventCategory</td>
             <td>related-to</td>
-            <td>Composition</td>
-            <td>category</td>
-            
+            <td>Composition</td><td>category</td>
             <td>The mapping proposed reflects a possible interpretation of this element as classification of the document; DocumentReference.category should be used if used for filtering document searches. If instead it represents the type of event that occurred, event.code for <span style="color:#2e7d32;font-weight:600;">〔R4〕</span> and event.detail.concept for<span style="color:#2e7d32;font-weight:600;">〔R5〕</span></td>
           </tr>
 
@@ -259,6 +238,12 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>custodian</td>
             
             <td>Reference to Organization.</td>
+          </tr>
+          <tr>
+            <td>header.countryOfOrigin</td>
+            <td>no-map</td>
+            <td>Composition</td><td></td>
+            <td>No native Composition element.</td>
           </tr>
 <!-- DOCUMENT BODY -->
           <tr>
