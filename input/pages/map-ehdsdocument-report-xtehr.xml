@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <div xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
-    <title>EHDSDocument ↔ DiagnosticReportEuCore (Xt-EHR)</title>
 
-  </head>
-
-  <body>
     
     <div class="model-map-block">
       <div class="callout-wrapper">
@@ -281,5 +275,4 @@ The models are expected to continue evolving, with updates incorporated into thi
     <p style="margin-top:2rem;color:#555;">
       Return to overview: <a href="modelmap-xtehr.html">EHDS Logical Models ↔ FHIR Profiles</a>
     </p>
-  </body>
 </div>
