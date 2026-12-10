@@ -249,6 +249,12 @@
             
             <td></td>
           </tr>
+          <tr>
+            <td>note</td>
+            <td>source-is-broader-than-target</td>
+            <td>Condition</td><td>note.text</td>
+            <td></td>
+          </tr>
 
         </tbody>
       </table>

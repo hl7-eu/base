@@ -97,20 +97,16 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.author[x]</td>
-            
-            <td>equivalent</td>
+            <td>source-is-broader-than-target</td>
             <td>Flag</td><td>author</td>
-            
-            <td></td>
+            <td>The EHDS model allows several authors (0..*); FlagPatientEuCore allows one (0..1).</td>
           </tr>
 
           <tr>
             <td>header.date</td>
-            
             <td>no-map</td>
             <td>Flag</td><td></td>
-            
-            <td>No direct native Flag element for authoring timestamp.</td>
+            <td class="card-gap">No native Flag element for the date of finalisation or issuance (0..1 in the EHDS model).</td>
           </tr>
           <tr>
             <td>header.status</td>
@@ -122,20 +118,15 @@ The models are expected to continue evolving, with updates incorporated into thi
           </tr>
           <tr>
             <td>header.language</td>
-            
-            <td>equivalent</td>
+            <td>source-is-broader-than-target</td>
             <td>Flag</td><td>language</td>
-            
-            <td></td>
+            <td>The EHDS model allows several languages (0..*); Flag.language allows one (0..1).</td>
           </tr>
-          <!-- ROOT EHDSAlert elements -->
           <tr>
             <td>description</td>
-            
             <td>source-is-broader-than-target</td>
-            <td>Flag</td><td>extensions:note.valueAnnotation.text</td>
-            
-            <td>The mapping applies if the description represents additional information collected about the alert.<br></br><code>code.text</code> should be used if it represents the textual rendering of coded content, or textual description of the alert.</td>
+            <td>Flag</td><td>extension:note.valueAnnotation.text</td>
+            <td>The mapping applies if the description represents additional information collected about the alert. code.text should be used if it represents the textual rendering of coded content, or textual description of the alert.</td>
           </tr>
 <!--           <tr>
             <td>description</td>
