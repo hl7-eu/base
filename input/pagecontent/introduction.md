@@ -1,3 +1,7 @@
+{::comment}
+This page starts with HTML: this comment keeps the published markdown from starting with a tag.
+{:/comment}
+
 <div class="alert alert-info" style="font-size: 95%; margin-top:1em;">
   <div>
     <strong>At a glance – HL7 Europe Base and Core IG</strong>

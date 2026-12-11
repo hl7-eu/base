@@ -1,3 +1,7 @@
+{::comment}
+This page starts with HTML: this comment keeps the published markdown from starting with a tag.
+{:/comment}
+
 <!-- Horizontal banner -->
 
 <div style="
