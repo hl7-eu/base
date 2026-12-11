@@ -171,15 +171,11 @@ The models are expected to continue evolving, with updates incorporated into thi
             
             <td></td>
           </tr>
-<!-- onsetDate -->
           <tr>
             <td>onsetDate</td>
-            
             <td>equivalent</td>
-            <td>AllergyIntolerance</td><td>onset[x]</td>
-            
-            <td>FHIR supports multiple datatypes; here you have dateTime → map to <code>onsetDateTime</code>.
-            </td>
+            <td>AllergyIntolerance</td><td>onsetDateTime</td>
+            <td></td>
           </tr>
 
           <!-- endDate -->

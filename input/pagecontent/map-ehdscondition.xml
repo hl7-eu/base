@@ -136,27 +136,18 @@
             <td></td>
           </tr>
 
-          <!-- onsetDate -->
           <tr>
             <td>onsetDate</td>
-            
             <td>equivalent</td>
-            <td>Condition</td>
-            <td>onsetDateTime</td>
-            
-            <td>Map to <code>onsetDateTime</code> in FHIR.</td>
+            <td>Condition</td><td>onsetDateTime</td>
+            <td></td>
           </tr>
 
-          <!-- endDate -->
           <tr>
             <td>endDate</td>
-            
             <td>equivalent</td>
-            <td>Condition</td>
-            <td>abatementDateTime</td>
-            
-            <td>Use <code>abatementDateTime</code>; abatement may also be represented by
-              clinicalStatus = resolved.</td>
+            <td>Condition</td><td>abatementDateTime</td>
+            <td>Abatement may also be represented by <code>clinicalStatus</code> = resolved.</td>
           </tr>
 
           <!-- category -->
@@ -230,7 +221,7 @@
             <td>specialistContact</td>
             <td>source-is-narrower-than-target</td>
             <td>CareTeam</td><td>note.text</td>
-            <td class="card-gap">FHIR Condition has no native participant element. Suggest to use <code> Condition.note</code> to record in a textual form who should be contacted. When used, this information can also be derived from the <code>CareTeam</code> involved for the care of this Condition (referred in <code>CareTeam.reason</code>). <strong>Open issue:</strong> the resource is CareTeam but the element is note.text; should this row point to Condition.note.text?</td>
+            <td class="card-gap">FHIR R4 Condition has no native participant element. Suggest to use <code> Condition.note</code> to record in a textual form who should be contacted. When used, this information can also be derived from the <code>CareTeam</code> involved for the care of this Condition (referred in <code>CareTeam.reason</code>). The specialist contact can also be recorded in <code>Condition.participant</code> (<code>actor</code>, with a <code>function</code> for the role): native in R5, and pre-adopted in R4 with the cross-version extension <code>http://hl7.org/fhir/5.0/StructureDefinition/extension-Condition.participant</code>. <strong>Open issue:</strong> the resource is CareTeam but the element is note.text; should this row point to Condition.note.text?</td>
           </tr>
 
           <!-- externalResource -->
